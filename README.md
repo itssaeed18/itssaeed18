@@ -12,7 +12,7 @@
 
 ## 🚀 About Me
 
-Hey there! I'm **Saeed Setareh**, a 15-year-old tech enthusiast from **Bijar, Kurdistan, Iran 🇮🇷**.
+I'm **Saeed Setareh**, a 15-year-old tech enthusiast from **Bijar, Kurdistan, Iran**.
 
 💻 I love programming, exploring new technologies, and turning creative ideas into real-world projects.
 
@@ -50,7 +50,7 @@ An offline multiplayer party game for Android, developed using **Kotlin** and **
 - 🏪 Published on Myket
 
 <p align="center">
-  <a href="YOUR_MYKET_LINK">
+  <a href="https://myket.ir/app/com.saeed.spy/">
     <img src="https://img.shields.io/badge/Download%20on-Myket-8B5CF6?style=for-the-badge&logo=android&logoColor=white" />
   </a>
 </p>
@@ -69,10 +69,4 @@ An offline multiplayer party game for Android, developed using **Kotlin** and **
   </a>
 </p>
 
----
 
-<p align="center">
-  <b>✨ Code. Create. Innovate. Repeat. ✨</b>
-  <br><br>
-  🇮🇷 Proudly from Iran | Made with ❤️ by Saeed Setareh
-</p>
